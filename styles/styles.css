@@ -10,7 +10,7 @@
 
 body {
     margin: 0;
-    background-color: #f3ebdd;
+    background-color: var(--achtergrond-kleur);
     font-family: "Cherry Swash", serif;
 }
 
@@ -182,7 +182,7 @@ section {
 /* collectie pagina */
 
 .collectie-pagina {
-    background-color: #f3eadd;
+    background-color: var(--achtergrond-kleur);
 }
 
 .collectie-header {
@@ -254,7 +254,7 @@ section {
         max-width: 430px;
         min-height: 100vh;
         margin: 0 auto;
-        background-color: #f3ebdd;
+        background-color: var(--achtergrond-kleur);
     }
 
     .onderste-navigatie {
