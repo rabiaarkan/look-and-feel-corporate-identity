@@ -27,6 +27,18 @@ Voor mijn opdrachtgever Olivia heb ik een webapp ontworpen. Het doel van de weba
 ## Light Mode
 <img width="596" height="743" alt="Scherm­afbeelding 2026-11-30 om 11 25 02" src="https://github.com/user-attachments/assets/9397a1f0-232b-471a-b8cd-e28d44790203" />
 
+Samen met mijn team heb ik een styleguide en een gedeelde stylesheet gemaakt. Hierbij hebben we rekening gehouden met de bestaande huisstijl van de opdrachtgever.
+
+<img width="468" height="472" alt="Scherm­afbeelding 2026-11-30 om 13 10 21" src="https://github.com/user-attachments/assets/f8ad5530-3cb2-4b19-9b43-3af5acf607f4" />
+
+<img width="389" height="568" alt="Scherm­afbeelding 2026-11-30 om 13 14 37" src="https://github.com/user-attachments/assets/3105670f-988b-4cfc-aae4-afa64479506e" />
+<img width="548" height="252" alt="Scherm­afbeelding 2026-11-30 om 13 14 22" src="https://github.com/user-attachments/assets/17d7215b-a7fa-49a9-b13c-53f5092cd33d" />
+
+De navigatie bestaat uit bloemen die opengaan wanneer je over de iconen hovert.
+
+<img width="427" height="99" alt="Scherm­afbeelding 2026-11-30 om 13 16 36" src="https://github.com/user-attachments/assets/3c906afd-0574-4363-a144-664e97ead469" />
+
+
 
 ## Kenmerken
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met Javascript gedaan en hoe? Misschien heb je een framwork of library gebruikt? -->
