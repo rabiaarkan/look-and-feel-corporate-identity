@@ -74,6 +74,17 @@ section {
     width: 100%;
     position: relative;
     margin-top: 40px;
+
+    h3 {
+    background-color: white;
+    color: #284326;
+    font-size: 1rem;
+    font-weight: normal;
+    text-align: center;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 0 0 10px;
+}
 }
 
 .gras {
@@ -88,17 +99,6 @@ section {
     width: 100%;
     display: block;
     border-radius: 20px;
-}
-
-.nieuws-frame h3 {
-    background-color: white;
-    color: #284326;
-    font-size: 1rem;
-    font-weight: normal;
-    text-align: center;
-    border-radius: 15px;
-    padding: 10px;
-    margin: 0 0 10px;
 }
 
 /* onderste navigatie */
