@@ -298,6 +298,44 @@ section {
     }
 }
 
+/* desktop weergave homepage */
+
+@media (min-width: 900px) {
+    .home-pagina {
+        max-width: none;
+        margin: 0;
+    }
+    .home-pagina header {
+        margin-left: 90px;
+    }
+    .home-pagina .onderste-navigatie {
+        left: 0;
+        top: 0;
+        width: 90px;
+        height: 100dvh;
+        transform: none;
+        flex-direction: column;
+        justify-content: center;   
+    }
+    .home-pagina .onderste-navigatie a {
+    width: 100%;
+    }
+    .home-pagina main {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+        margin-left: 90px;
+        padding: 0 60px 40px;  
+    }
+    .home-pagina .grote-titel {
+    grid-column: 1 / -1;
+    }
+    .home-pagina .nieuws-foto {
+        aspect-ratio: 2 / 1;
+        object-fit: cover;
+    }
+}
+
 }
 
 body {
