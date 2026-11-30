@@ -154,9 +154,8 @@ section {
     padding: 15px 20px;
     min-height: 75px;
     border: none;
-}
 
-.veldverkenner-header h1 {
+    h1 {
     font-family: "Cherry Swash", serif;
     font-size: 1.6rem;
     font-weight: normal;
@@ -164,6 +163,8 @@ section {
     text-align: center;
     color: var(--tekst-kleur);
 }
+}
+
 
 /* kaart */
 
